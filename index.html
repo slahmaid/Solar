@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PRUMYSL | Premium Solar Security</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              solar: {
+                400: '#F59E0B', // Standard Amber for highlights
+                500: '#D97706', // Burnished Gold (Darker for visibility on white)
+                600: '#B45309', // Deep Amber for text
+                glow: 'rgba(217, 119, 6, 0.3)',
+              },
+              neutral: {
+                50: '#fafafa',  // Alabaster
+                100: '#f5f5f5', // Soft Gray
+                200: '#e5e5e5', // Border
+                300: '#d4d4d4',
+                400: '#a3a3a3',
+                500: '#737373', // Secondary Text
+                600: '#525252',
+                800: '#262626',
+                900: '#171717', // Primary Text (Deep Charcoal)
+              }
+            },
+            backgroundImage: {
+              'luxury-gradient': 'linear-gradient(to bottom, #ffffff 0%, #f5f5f5 100%)',
+              'soft-radial': 'radial-gradient(circle at center, #ffffff 0%, #f5f5f5 100%)',
+            },
+            boxShadow: {
+              'soft-lift': '0 10px 40px -10px rgba(0,0,0,0.08)',
+              'glass': '0 8px 32px 0 rgba(0, 0, 0, 0.05)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom scrollbar for webkit */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f5f5f5;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #d4d4d4;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #a3a3a3;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^11.0.0",
+    "path": "https://aistudiocdn.com/path@^0.12.7",
+    "vite": "https://aistudiocdn.com/vite@^7.2.6",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1",
+    "url": "https://aistudiocdn.com/url@^0.11.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-white text-neutral-900 antialiased selection:bg-solar-100 selection:text-solar-900">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
